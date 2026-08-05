@@ -62,3 +62,22 @@ Created initial data structures for:
 ---
 
 ## Repository Structure
+kc-s1377-calendar
+
+├── data/
+│   ├── events.json
+│   ├── history.json
+│   └── predictions.json
+│
+├── docs/
+│   ├── ARCHITECTURE_v1.0.0.md
+│   └── DATA_MODEL.md
+│
+├── snapshots/
+│   └── Historical project states
+│
+├── calendar/
+│   └── Calendar exports
+│
+└── config/
+└── Project configuration
