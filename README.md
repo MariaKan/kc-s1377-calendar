@@ -81,3 +81,32 @@ kc-s1377-calendar
 │
 └── config/
 └── Project configuration
+
+---
+
+## Server
+
+Current tracked server:
+
+**S1377**
+
+---
+
+## Future Development
+
+See:
+
+`ROADMAP.md`
+
+for planned features and future versions.
+
+---
+
+## Project Philosophy
+
+The goal is not only to create a calendar, but to build a reliable KC event intelligence system based on:
+
+- Real observations
+- Historical data
+- Rotation analysis
+- Player strategy needs
