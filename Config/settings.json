@@ -1,0 +1,23 @@
+{
+  "project": {
+    "name": "KC S1377 Calendar",
+    "version": "1.0.0",
+    "description": "King's Choice event tracking and prediction system"
+  },
+  "server": {
+    "id": "S1377"
+  },
+  "tracking": {
+    "confirmed_data_only": true,
+    "predictions_separated": true,
+    "snapshots_enabled": true
+  },
+  "calendar": {
+    "export_enabled": false,
+    "formats": [
+      "google_calendar",
+      "ics",
+      "discord"
+    ]
+  }
+}
