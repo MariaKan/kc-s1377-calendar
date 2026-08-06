@@ -4,27 +4,9 @@
     "name": "Charm Ranking",
     "type": "ranking",
     "server": "S1377",
-    "duration_days": 1,
+    "duration_days": 2,
     "status": "tracked",
     "notes": "Charm ranking event. Tracking rotation and ranking requirements."
-  },
-  {
-    "id": "bonfire-minigame",
-    "name": "Bonfire Minigame",
-    "type": "minigame",
-    "server": "S1377",
-    "duration_days": 1,
-    "status": "tracked",
-    "notes": "Minigame event tracked separately from ranking events."
-  },
-  {
-    "id": "heroic-path",
-    "name": "Heroic Path",
-    "type": "ranking",
-    "server": "S1377",
-    "duration_days": 3,
-    "status": "tracked",
-    "notes": "Tracked for rewards, titles and player progression planning."
   },
   {
     "id": "alliance-exp-ranking",
@@ -32,8 +14,8 @@
     "type": "ranking",
     "server": "S1377",
     "duration_days": 2,
-    "status": "active",
-    "notes": "Active event observed on 2026-08-06."
+    "status": "tracked",
+    "notes": "Alliance experience ranking event."
   },
   {
     "id": "rebel-repression-minigame",
@@ -41,7 +23,61 @@
     "type": "minigame",
     "server": "S1377",
     "duration_days": 2,
-    "status": "active",
-    "notes": "Active event observed on 2026-08-06."
+    "status": "tracked",
+    "notes": "Rebel Repression minigame event."
+  },
+  {
+    "id": "bonfire-minigame",
+    "name": "Bonfire Minigame",
+    "type": "minigame",
+    "server": "S1377",
+    "duration_days": 2,
+    "status": "tracked",
+    "notes": "Bonfire themed minigame event."
+  },
+  {
+    "id": "heroic-path",
+    "name": "Heroic Path",
+    "type": "special",
+    "server": "S1377",
+    "duration_days": 7,
+    "status": "tracked",
+    "notes": "Tracked for rewards, titles and progression planning."
+  },
+  {
+    "id": "state-power-ranking",
+    "name": "State Power Ranking",
+    "type": "ranking",
+    "server": "S1377",
+    "duration_days": 2,
+    "status": "tracked",
+    "notes": "State power competition tracking."
+  },
+  {
+    "id": "cross-server-war",
+    "name": "Cross Server War",
+    "type": "cross-server",
+    "server": "S1377",
+    "duration_days": null,
+    "status": "planned",
+    "notes": "Future tracking category."
+  },
+  {
+    "id": "alliance-events",
+    "name": "Alliance Events",
+    "type": "alliance",
+    "server": "S1377",
+    "duration_days": null,
+    "status": "planned",
+    "notes": "Alliance related event category."
+  },
+  {
+    "id": "resource-events",
+    "name": "Resource Events",
+    "type": "resource",
+    "server": "S1377",
+    "duration_days": null,
+    "status": "planned",
+    "notes": "Resource collection and spending events."
   }
 ]
