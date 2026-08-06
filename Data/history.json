@@ -1,0 +1,23 @@
+[
+  {
+    "event_id": "charm-ranking",
+    "start_date": "2026-08-05",
+    "end_date": "2026-08-05",
+    "source": "player tracking",
+    "notes": "Confirmed Charm Ranking occurrence on S1377."
+  },
+  {
+    "event_id": "alliance-exp-ranking",
+    "start_date": "2026-08-06",
+    "end_date": "2026-08-07",
+    "source": "player tracking",
+    "notes": "Confirmed Alliance EXP Ranking occurrence on S1377."
+  },
+  {
+    "event_id": "rebel-repression-minigame",
+    "start_date": "2026-08-06",
+    "end_date": "2026-08-07",
+    "source": "player tracking",
+    "notes": "Confirmed Rebel Repression Minigame occurrence on S1377."
+  }
+]
