@@ -4,7 +4,7 @@
     "name": "Charm Ranking",
     "type": "ranking",
     "server": "S1377",
-    "duration_days": 3,
+    "duration_days": 1,
     "status": "tracked",
     "notes": "Charm ranking event. Tracking rotation and ranking requirements."
   },
@@ -13,7 +13,7 @@
     "name": "Bonfire Minigame",
     "type": "minigame",
     "server": "S1377",
-    "duration_days": 3,
+    "duration_days": 1,
     "status": "tracked",
     "notes": "Minigame event tracked separately from ranking events."
   },
@@ -22,8 +22,26 @@
     "name": "Heroic Path",
     "type": "ranking",
     "server": "S1377",
-    "duration_days": 7,
+    "duration_days": 3,
     "status": "tracked",
     "notes": "Tracked for rewards, titles and player progression planning."
+  },
+  {
+    "id": "alliance-exp-ranking",
+    "name": "Alliance EXP Ranking",
+    "type": "ranking",
+    "server": "S1377",
+    "duration_days": 2,
+    "status": "active",
+    "notes": "Active event observed on 2026-08-06."
+  },
+  {
+    "id": "rebel-repression-minigame",
+    "name": "Rebel Repression Minigame",
+    "type": "minigame",
+    "server": "S1377",
+    "duration_days": 2,
+    "status": "active",
+    "notes": "Active event observed on 2026-08-06."
   }
 ]
