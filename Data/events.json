@@ -1,0 +1,29 @@
+[
+  {
+    "id": "charm-ranking",
+    "name": "Charm Ranking",
+    "type": "ranking",
+    "server": "S1377",
+    "duration_days": 3,
+    "status": "tracked",
+    "notes": "Charm ranking event. Tracking rotation and ranking requirements."
+  },
+  {
+    "id": "bonfire-minigame",
+    "name": "Bonfire Minigame",
+    "type": "minigame",
+    "server": "S1377",
+    "duration_days": 3,
+    "status": "tracked",
+    "notes": "Minigame event tracked separately from ranking events."
+  },
+  {
+    "id": "heroic-path",
+    "name": "Heroic Path",
+    "type": "ranking",
+    "server": "S1377",
+    "duration_days": 7,
+    "status": "tracked",
+    "notes": "Tracked for rewards, titles and player progression planning."
+  }
+]
